@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Europa</title>
+    <script src="java.js" defer></script>
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header id="Menus">
+        <div class="logo">
+            <img src="./logo_menu.png" height="100" alt="logo">
+            <h1>Explora Brasil</h1>
+        </div>
+        <nav>
+            <div class="menu">
+                <a href="pagina_inicial.html">Inicio</a>
+            </div>
+
+            <details class="menu">
+                <summary>Nacionais</summary>
+
+                <div class="opcoes">
+                    <a href="norte_pipi.html">Norte</a>
+                    <a href="nordeste_pipi.html">Nordeste</a>
+                    <a href="sul_pipi.html">Sul</a>
+                    <a href="centro_oeste_pipi.html">Centro-Oeste</a>
+                    <a href="sudeste_pipi.html">Sudeste</a>
+
+                </div>
+            </details>
+
+            <details class="menu">
+                <summary>Internacionais</summary>
+
+                <div class="opcoes">
+                    <a href="america_pipi.html">America</a>
+                    <a href="europa_pipi.html">Europa</a>
+                    <a href="asia_pipi.html">Asia</a>
+                </div>
+            </details>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h1 class="titulo">Nordeste</h1>
+
+        <label for="seletor-fundo">Escolha a cor do painel:</label>
+
+        <select id="seletor-fundo">
+            <option value="#170630">Roxo escuro</option>
+            <option value="#243b55">Azul</option>
+            <option value="#315c4b">Verde</option>
+            <option value="#5b2c6f">Roxo</option>
+        </select>
+
+        <button type="button" id="botao-destaque">
+            Destacar painel
+        </button>
+
+        <button type="button" id="botao-restaurar">
+            Restaurar aparência
+        </button>
+
+    </section>
+
+    <section id="painel-interativo">
+        <h2>Explore o Nordeste!</h2>
+        <p>
+            Personalize este painel utilizando os controles acima.
+            Escolha uma cor, destaque o texto ou restaure a aparência original.
+        </p>
+    </section>
+
+        <div class="cards-container">
+        <div class="card" id="card3">
+
+            <div class="divft">
+                <img src="./fotos/Bahia.jpg" alt="" class="avatar">
+            </div>
+
+            <div class="bio">
+                <div class="lugar">
+                    <h1 class="title">Bahia</h1>
+                    <h2 class="destaque">confira os preços das regiões</h2>
+                </div>
+                <button class="veja" id="button" onclick="window.location.href='veja_BA.html'">Veja mais</button>
+            </div>
+
+            </div>
+
+            <div class="card" id="card4">
+
+                <div class="divft">
+                    <img src="./fotos/Paraiba.jpg" alt="" class="avatar">
+                </div>
+
+                <div class="bio">
+                    <div class="lugar">
+                        <h1 class="title">Paraiba</h1>
+                        <h2 class="destaque">confira os preços das regiões</h2>
+                    </div>
+                    <button class="veja" id="button" onclick="window.location.href='veja_PR.html'">Veja mais</button>
+                </div>
+
+            </div>
+
+            <div class="card" id="card5">
+
+                <div class="divft">
+                    <img src="./fotos/Rio Grande do Norte.jpg" alt="" class="avatar">
+                </div>
+
+                <div class="bio">
+                    <div class="lugar">
+                        <h1 class="title">Rio Grande do Norte</h1>
+                        <h2 class="destaque">confira os preços das regiões</h2>
+                    </div>
+                    <button class="veja" id="button" onclick="window.location.href='veja_RN.html'">Veja mais</button>
+                </div>
+
+            </div>
+
+        </div>   
+    </main>
+
+    <footer >
+        <section>
+            <p>Para entrar em contato conosco, segue os dados a baixo.</p>
+            <ul>
+                <li>Gmail:ExploraBrasil@gmail.com</li>
+                <li>contato:(00) 12 3456-7890.</li>
+                <li>Redes Sociais: Instagram(@Explora-Brasil), Facebook(@Explora_Brasil).</li>
+            </ul>
+        </section>
+    </footer>
+
+
+</body>
+</html>
